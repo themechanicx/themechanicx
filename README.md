@@ -337,15 +337,11 @@ My long-term ambition is to turn innovative ideas into useful technology product
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=themechanicx&bg_color=0D1117&color=C4A7FF&line=55DFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity graph" />
-
 <img src="https://github-readme-stats.vercel.app/api/wakatime?username=themechanicx&hide_border=true&bg_color=0D1117" alt="" width="0" height="0" />
 
 <img src="https://img.shields.io/github/commit-activity/y/themechanicx/themechanicx?style=for-the-badge&color=6D4AFF&labelColor=111827&label=COMMITS" />
 <img src="https://img.shields.io/github/repo-size/themechanicx/themechanicx?style=for-the-badge&color=55DFFF&labelColor=111827" />
 <img src="https://img.shields.io/github/last-commit/themechanicx/themechanicx?style=for-the-badge&color=C4A7FF&labelColor=111827" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=themechanicx&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
 
 <br/><br/>
 
