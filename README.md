@@ -324,7 +324,7 @@ My long-term ambition is to turn innovative ideas into useful technology product
 <div align="center">
 
 <a href="https://github.com/themechanicx">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=themechanicx&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A7FF&icon_color=55DFFF&text_color=C9D1D9&ring_color=C4A7FF&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=themechanicx&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A7FF&icon_color=55DFFF&text_color=C9D1D9&ring_color=C4A7FF&count_private=true" alt="GitHub stats" />
 </a>
 <a href="https://github.com/themechanicx">
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themechanicx&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4A7FF&text_color=C9D1D9&langs_count=8" alt="Top languages" />
