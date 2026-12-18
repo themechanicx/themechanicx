@@ -319,16 +319,15 @@ Through **TARSLabs**, I aim to explore an independent technology ecosystem conne
 My long-term ambition is to turn innovative ideas into useful technology products and engineering solutions.
 
 ---
-
 # ◈ GITHUB ACTIVITY
 
 <div align="center">
 
 <a href="https://github.com/themechanicx">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=themechanicx&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A7FF&icon_color=55DFFF&text_color=C9D1D9&ring_color=C4A7FF" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=themechanicx&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A7FF&icon_color=55DFFF&text_color=C9D1D9&ring_color=C4A7FF&include_all_commits=true&count_private=true" alt="GitHub stats" />
 </a>
 <a href="https://github.com/themechanicx">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themechanicx&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4A7FF&text_color=C9D1D9" alt="Top languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themechanicx&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4A7FF&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 </a>
 
 <br/>
@@ -337,32 +336,25 @@ My long-term ambition is to turn innovative ideas into useful technology product
 
 <br/><br/>
 
-### 📅 CONTRIBUTION CALENDAR
-
-<img src="https://ghchart.rshah.org/6D4AFF/themechanicx" width="100%" alt="Contribution calendar" />
-
-<br/>
-
 ### 🐍 CONTRIBUTION SNAKE
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=themechanicx&hide_border=true&bg_color=0D1117" alt="" width="0" height="0" />
-
-<img src="https://img.shields.io/github/commit-activity/y/themechanicx/themechanicx?style=for-the-badge&color=6D4AFF&labelColor=111827&label=COMMITS" />
-<img src="https://img.shields.io/github/repo-size/themechanicx/themechanicx?style=for-the-badge&color=55DFFF&labelColor=111827" />
-<img src="https://img.shields.io/github/last-commit/themechanicx/themechanicx?style=for-the-badge&color=C4A7FF&labelColor=111827" />
-
-<br/><br/>
 
 <img src="https://raw.githubusercontent.com/themechanicx/themechanicx/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
+<br/>
+
+<img src="https://img.shields.io/github/followers/themechanicx?style=for-the-badge&color=6D4AFF&labelColor=111827" />
+<img src="https://img.shields.io/github/stars/themechanicx?style=for-the-badge&color=55DFFF&labelColor=111827" />
+<img src="https://img.shields.io/github/last-commit/themechanicx/themechanicx?style=for-the-badge&color=C4A7FF&labelColor=111827" />
+
 </div>
 
+### 🛠️ CURRENTLY BUILDING
+
+- J.A.R.V.I.S. — voice + automation modules
+- MARK-LVIII — control plane and approval system
+- TARSLabs — product experiments
+
 *Statistics are supplied by third-party services and may be temporarily unavailable.*
-
----
-
 # ◈ CONNECT WITH ME
 
 <div align="center">
