@@ -25,7 +25,7 @@
 
 <div align="center">
 
-<img src="assets/mohid-avatar.png" width="170" alt="Mohid's portrait" />
+<img src="https://github.com/themechanicx.png?size=170" width="170" alt="Mohid's portrait" style="border-radius:50%" />
 
 # Hello, I'm Mohid 👋
 
