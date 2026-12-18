@@ -335,6 +335,16 @@ My long-term ambition is to turn innovative ideas into useful technology product
 
 <img src="https://streak-stats.demolab.com?user=themechanicx&hide_border=true&background=0D1117&ring=C4A7FF&fire=55DFFF&currStreakLabel=C4A7FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="165" alt="Streak" />
 
+<br/><br/>
+
+### 📅 CONTRIBUTION CALENDAR
+
+<img src="https://ghchart.rshah.org/6D4AFF/themechanicx" width="100%" alt="Contribution calendar" />
+
+<br/>
+
+### 🐍 CONTRIBUTION SNAKE
+
 <br/>
 
 <img src="https://github-readme-stats.vercel.app/api/wakatime?username=themechanicx&hide_border=true&bg_color=0D1117" alt="" width="0" height="0" />
